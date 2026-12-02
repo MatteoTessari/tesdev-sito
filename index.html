@@ -15,9 +15,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,700;0,800;0,900;1,900&family=Patrick+Hand&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tesdev","url":"https://tesdev.it/","logo":"https://tesdev.it/img/icona_180.png","email":"tesdev.studio@gmail.com","sameAs":["https://www.instagram.com/tesdev_studio","https://www.tiktok.com/@tesdev_studio"]}</script>
 </head>
-<body data-page="home">
+<body data-page="home" class="home">
 <header><div class="w">
  <a class="logo mk" href="index.html">Tesdev</a>
  <nav>
@@ -29,12 +30,26 @@
  <div class="lang" role="group" aria-label="Lingua"><button id="b-it" aria-pressed="true">IT</button>/<button id="b-en" aria-pressed="false">EN</button></div>
 </div></header>
 <main>
- <div class="w stage">
-  <h1 class="mk big">Tesdev</h1>
-  <p class="line"><span data-l="it">Facciamo giochi per telefono, in Italia. Con calma, e con le mani in pasta.</span><span data-l="en">We make phone games in Italy. Slowly, and with our hands in the dough.</span></p>
-  <div class="bubble"><span data-l="it">Psst! In paese stiamo preparando qualcosa.</span><span data-l="en">Psst! Something's cooking in town.</span></div>
-  <img class="mascot" src="img/b1.webp" width="559" height="840" alt="Il barista di Lamplight Town, sorpreso, con il vassoio in mano">
- </div>
+ <section class="lightup" id="accendi" aria-label="Tesdev">
+  <div class="lu-pin">
+   <div class="lu-cam">
+    <picture><source media="(max-width:760px)" srcset="img/paese_m_acceso.webp"><img class="lu-lit" src="img/paese_d_acceso.webp" alt="Il centro di Lamplight Town con tutte le luci accese" fetchpriority="high"></picture>
+    <picture><source media="(max-width:760px)" srcset="img/paese_m_buio.webp"><img class="lu-dark" src="img/paese_d_buio.webp" alt="" aria-hidden="true"></picture>
+    <div class="lu-glow" aria-hidden="true"></div>
+   </div>
+   <div class="lu-shade" aria-hidden="true"></div>
+   <div class="w lu-text">
+    <h1 class="mk big">Tesdev</h1>
+    <p class="line"><span data-l="it">Facciamo giochi per telefono, in Italia. Con calma, e con le mani in pasta.</span><span data-l="en">We make phone games in Italy. Slowly, and with our hands in the dough.</span></p>
+   </div>
+   <div class="lu-hint" aria-hidden="true"><span data-l="it">scorri per accendere il paese</span><span data-l="en">scroll to light up the town</span><svg viewBox="0 0 40 60"><path d="M20 4c-3 14 4 26 0 50M20 54l-9-11M20 54l10-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div>
+   <div class="lu-meter" aria-hidden="true"><span data-l="it">luci accese</span><span data-l="en">lights on</span> <b class="lu-pct">0%</b></div>
+   <div class="lu-bar">
+    <div class="bubble"><span data-l="it">Psst! In paese stiamo preparando qualcosa.</span><span data-l="en">Psst! Something's cooking in town.</span></div>
+    <img class="lu-mascot" src="img/b1.webp" width="559" height="840" alt="Il barista di Lamplight Town, sorpreso, con il vassoio in mano">
+   </div>
+  </div>
+ </section>
  <div class="dark" id="giochi"><div class="w">
   <h2 class="h2"><span data-l="it">I nostri giochi</span><span data-l="en">Our games</span></h2>
   <a class="game-row" href="lamplight-town.html">
@@ -48,6 +63,34 @@
   </a>
   <div class="next"><span data-l="it">E il prossimo gioco? Per ora è un segreto.</span><span data-l="en">And the next game? It's a secret, for now.</span></div>
  </div></div>
+ <section class="road" id="strada" aria-labelledby="strada-h">
+  <div class="road-pin"><div class="w">
+   <h2 class="h2" id="strada-h"><span data-l="it">Una strada, un negozio alla volta</span><span data-l="en">One street, one shop at a time</span></h2>
+   <p class="road-sub"><span data-l="it">In Lamplight Town ogni negozio spento ha la sua strada di livelli. Finisci la strada e si riaccende. Poi si apre il prossimo.</span><span data-l="en">In Lamplight Town every dark shop has its own street of levels. Finish the street and it lights up again. Then the next one opens.</span></p>
+   <div class="road-map">
+    <svg class="road-svg d" viewBox="0 0 1000 300" aria-hidden="true"><path class="road-base" d="M30 230 C140 230 170 80 290 80 S430 220 540 220 S690 70 790 70 S920 160 975 150"/><path class="road-ink" d="M30 230 C140 230 170 80 290 80 S430 220 540 220 S690 70 790 70 S920 160 975 150"/><circle class="road-lamp" r="11"/></svg>
+    <svg class="road-svg m" viewBox="0 0 300 760" aria-hidden="true"><path class="road-base" d="M60 20 C60 120 240 110 240 210 S60 320 60 410 S240 520 240 610 S150 720 150 745"/><path class="road-ink" d="M60 20 C60 120 240 110 240 210 S60 320 60 410 S240 520 240 610 S150 720 150 745"/><circle class="road-lamp" r="11"/></svg>
+    <ol class="stops">
+     <li data-at=".16"><span class="dot"></span><b><span data-l="it">Il forno di Rosa</span><span data-l="en">Rosa's bakery</span></b><small><span data-l="it">la prima luce</span><span data-l="en">the first light</span></small></li>
+     <li data-at=".42"><span class="dot"></span><b><span data-l="it">Il bar</span><span data-l="en">The café</span></b><small><span data-l="it">il caffè è già pronto</span><span data-l="en">coffee's ready</span></small></li>
+     <li data-at=".68"><span class="dot"></span><b><span data-l="it">Il barbiere</span><span data-l="en">The barber</span></b><small><span data-l="it">qui si sa tutto</span><span data-l="en">he hears everything</span></small></li>
+     <li data-at=".9" class="end"><span class="dot"></span><b><span data-l="it">La scuola</span><span data-l="en">The school</span></b><small><span data-l="it">e poi il resto del paese</span><span data-l="en">then the rest of town</span></small></li>
+    </ol>
+   </div>
+  </div></div>
+ </section>
+ <section class="reel" id="bottega" aria-labelledby="reel-h">
+  <div class="reel-pin">
+   <div class="w"><h2 class="h2" id="reel-h"><span data-l="it">Come nasce, foto per foto</span><span data-l="en">How it's made, shot by shot</span></h2></div>
+   <div class="reel-track">
+    <figure><img src="img/blender.webp" width="900" height="638" loading="lazy" alt="Un angolo di paese ancora come modello 3D grezzo"><figcaption><b>1</b><span data-l="it">Prima lo costruiamo in 3D, senza colori.</span><span data-l="en">First we build it in 3D, no colour yet.</span></figcaption></figure>
+    <figure><img src="img/dipinto.webp" width="900" height="638" loading="lazy" alt="Lo stesso angolo ridipinto, con i lampioni accesi"><figcaption><b>2</b><span data-l="it">Poi lo ridipingiamo e accendiamo i lampioni.</span><span data-l="en">Then we repaint it and switch on the lamps.</span></figcaption></figure>
+    <figure class="tall"><img src="img/dialog.webp" width="556" height="1224" loading="lazy" alt="Rosa la fornaia parla con il nuovo sindaco"><figcaption><b>3</b><span data-l="it">Rosa ti racconta cosa è successo.</span><span data-l="en">Rosa tells you what happened.</span></figcaption></figure>
+    <figure class="tall"><img src="img/album.webp" width="540" height="1200" loading="lazy" alt="L'album dei ricordi con la prima figurina"><figcaption><b>4</b><span data-l="it">Ogni capitolo lascia una figurina.</span><span data-l="en">Every chapter leaves a sticker.</span></figcaption></figure>
+    <figure class="tall"><img src="img/phone.webp" width="540" height="1200" loading="lazy" alt="La mappa del paese sul telefono"><figcaption><b>5</b><span data-l="it">E lo proviamo su un vecchio telefono di casa.</span><span data-l="en">And we test it on an old phone at home.</span></figcaption></figure>
+   </div>
+  </div>
+ </section>
  <section class="diary" aria-labelledby="diario"><div class="w">
   <h2 id="diario"><span data-l="it">Dal quaderno di bottega</span><span data-l="en">From the workshop notebook</span></h2>
   <p class="sub"><span data-l="it">Cosa abbiamo cambiato in Lamplight Town negli ultimi giorni.</span><span data-l="en">What we changed in Lamplight Town over the last few days.</span></p>
@@ -69,5 +112,6 @@
 <footer><div class="w"><span class="mk">Tesdev</span><span><span data-l="it">© 2026 Tesdev · Italia</span><span data-l="en">© 2026 Tesdev · Italy</span></span>
  <div class="links"><a href="index.html#giochi"><span data-l="it">Giochi</span><span data-l="en">Games</span></a><a href="studio.html">Studio</a><a href="stampa.html"><span data-l="it">Stampa</span><span data-l="en">Press</span></a><a href="contatti.html"><span data-l="it">Contatti</span><span data-l="en">Contact</span></a><a href="https://www.instagram.com/tesdev_studio">Instagram</a><a href="https://www.tiktok.com/@tesdev_studio">TikTok</a></div></div></footer>
 <script src="site.js"></script>
+<script src="home.js"></script>
 </body>
 </html>
